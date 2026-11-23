@@ -28,7 +28,7 @@ export default function TherapyPage() {
       <div className={`container ${sectionStyles.grid}`}>
         <Image src={room} alt="Ordinationsraum für Einzeltherapie" sizes="(max-width: 760px) 100vw, 50vw" className={sectionStyles.photo} />
         <div className="about-copy">
-          <p className="eyebrow">IM MITTELPUNKT</p>
+          <p className="eyebrow eyebrow-display">IM MITTELPUNKT</p>
           <h2 id="benefits-title">Was Einzeltherapie <em>bietet.</em></h2>
           <p className={`body-large ${sectionStyles.highlight}`}><em>Je nach Situation begleite ich Sie mit Einfühlungsvermögen, Wertschätzung, Behutsamkeit, Humor und – wenn hilfreich – auch mit Klarheit und Direktheit.</em></p>
           <p>Ich arbeite vorwiegend gesprächstherapeutisch und integriere bei Bedarf kreative Methoden, das Systembrett, Imaginationen und meditative Elemente in den therapeutischen Prozess.</p>
@@ -38,15 +38,17 @@ export default function TherapyPage() {
     </section>
     <section className={`section ${headingStyles.section}`} aria-labelledby="competencies-title">
       <div className={`container ${headingStyles.grid}`}>
-        <div className={`eyebrow ${headingStyles.label}`}><FadeIn rise>MEINE<br />KOMPETENZ-<br />BEREICHE</FadeIn></div>
+        <div className={`eyebrow eyebrow-display ${headingStyles.label}`}><FadeIn rise>MEINE<br />KOMPETENZ-<br />BEREICHE</FadeIn></div>
         <FadeIn>
           <h2 id="competencies-title" className={headingStyles.title}>Schwerpunkte in<br />der <em>Einzeltherapie</em></h2>
           <p className={headingStyles.statement}>Nicht alles, was uns prägt, muss uns für immer bestimmen. Veränderung<br />beginnt dort, wo wir den Mut finden, uns selbst zu begegnen.</p>
         </FadeIn>
       </div>
       <a className={headingStyles.artwork} href="/kontakt" aria-label="Zur Kontaktseite">
-              <span className={headingStyles.brain}><Image src="/images/gehirn-herz-transparent.svg" alt="" width={280} height={280} unoptimized /></span>
-        <span className={headingStyles.arrow}><Image src="/images/kontakt-gehirn.png" alt="" width={1672} height={941} /></span>
+        <span className={headingStyles.graphic}>
+          <span className={headingStyles.brain}><Image src="/images/gehirn-herz-transparent.svg" alt="" width={280} height={280} unoptimized /></span>
+          <span className={headingStyles.arrow}><Image src="/images/kontakt-gehirn.png" alt="" width={1672} height={941} /></span>
+        </span>
       </a>
     </section>
     <Competencies />

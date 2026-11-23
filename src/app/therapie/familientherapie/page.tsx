@@ -1,4 +1,8 @@
-import { TherapyDetail } from "../therapy-detail";
+import Image from "next/image";
+import { SiteFooter } from "@/components/site-footer";
+import { CenteredHeroText } from "../einzeltherapie/centered-hero-text";
+import heroPhoto from "../../../../public/images/familientherapie-hero-natural-hair-fullhd.webp";
+import styles from "./familientherapie.module.css";
 
 export const metadata = {
   title: "Familientherapie | Mag. Romina Lauzensky",
@@ -7,9 +11,20 @@ export const metadata = {
   openGraph: { title: "Familientherapie | Mag. Romina Lauzensky", description: "Familientherapie in Wien und Mödling.", url: "/therapie/familientherapie" },
 };
 
-export default function Page() {
-  return <TherapyDetail title="Familientherapie" lead="Veränderungen in einer Familie betreffen oft mehrere Menschen. Familientherapie schafft Raum für die unterschiedlichen Erfahrungen und Bedürfnisse." sections={[
-    { heading: "Jede Sichtweise zählt", paragraphs: ["Trennung, Patchwork-Konstellationen, Verluste oder wiederkehrende Konflikte können das Zusammenleben belasten. Im gemeinsamen Gespräch können die Beteiligten ihre Sichtweisen einbringen und einander besser verstehen.", "Ein geschützter, wertschätzender Rahmen hilft, auch schwierige Themen anzusprechen."] },
-    { heading: "Miteinander neue Wege finden", paragraphs: ["Wir betrachten festgefahrene Muster und suchen nach Möglichkeiten, anders miteinander zu sprechen und umzugehen. Dabei stehen die Anliegen der Familie im Mittelpunkt.", "Welche Personen an einem Gespräch teilnehmen und welche Fragen zuerst wichtig sind, lässt sich bei der Kontaktaufnahme klären."] },
-  ]} />;
+export default function FamilientherapiePage() {
+  return <>
+    <main id="inhalt" tabIndex={-1}>
+      <section className={styles.hero} aria-labelledby="familientherapie-title">
+        <Image src={heroPhoto} alt="Familie im gemeinsamen Gespräch auf dem Sofa" fill preload sizes="100vw" className={styles.background} unoptimized />
+        <div className={styles.copy}>
+          <CenteredHeroText>
+            <h1 id="familientherapie-title">Familientherapie</h1>
+            <h2>Wenn sich innerhalb einer Familie etwas verändert, <em>betrifft das meist alle.</em></h2>
+            <p>Familien sind lebendige Systeme, die durch Krankheiten, Trennungen, Patchwork-Konstellationen oder Verluste vor große Herausforderungen gestellt werden.</p>
+          </CenteredHeroText>
+        </div>
+      </section>
+    </main>
+    <SiteFooter />
+  </>;
 }

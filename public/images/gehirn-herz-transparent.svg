@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" role="img" aria-labelledby="title desc">
 <title id="title">Herz und Gehirn</title>
 <desc id="desc">Ein ruhig gezeichnetes Gehirn mit einem sanft um 15 Prozent größer und kleiner werdenden Herz in der Mitte.</desc>
-<g fill="none" stroke="#2E2E2E" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+<g fill="none" stroke="#2E2E2E" stroke-width="2.92008" stroke-linecap="round" stroke-linejoin="round">
 <path d="M140 84 C139 60 112 55 102 78 C88 75 81 88 83 99 C77 104 75 112 78 120 C69 130 71 143 79 150 C73 161 78 173 85 177 C84 189 93 196 103 195 C111 215 135 212 140 193"/>
 <path d="M140 84 C139 60 112 55 102 78 C88 75 81 88 83 99 C77 104 75 112 78 120 C69 130 71 143 79 150 C73 161 78 173 85 177 C84 189 93 196 103 195 C111 215 135 212 140 193" transform="translate(280 0) scale(-1 1)"/>
 <path d="M83 99 C87 95 92 94 97 95"/>

@@ -46,7 +46,7 @@ export default function Home() {
 
         <section className="intro section" id="raum" aria-labelledby="intro-title">
           <div className="container intro-grid">
-            <div className="eyebrow"><FadeIn rise>Ankommen. Wahrnehmen. Weitergehen.</FadeIn></div>
+            <div className="eyebrow eyebrow-display"><FadeIn rise>Ankommen. Wahrnehmen. Weitergehen.</FadeIn></div>
             <FadeIn><h2 id="intro-title">Nicht alles muss<br />so bleiben, <em>wie es ist.</em></h2><p className="intro-text">Psychotherapie kann ein Raum sein, um innezuhalten und neue Perspektiven zu erkunden. Gemeinsam richten wir den Blick auf Entwicklung, Lebensfreude und innere Stabilität – in deinem eigenen Tempo.</p></FadeIn>
           </div>
         </section>
@@ -58,7 +58,7 @@ export default function Home() {
               <figcaption><span>Mag. Romina Lauzensky</span><span>Psychotherapie · Wien & Mödling</span></figcaption>
             </figure>
             <div className="about-copy">
-              <p className="eyebrow">Der Mensch hinter der Begegnung</p>
+              <p className="eyebrow eyebrow-display">Der Mensch hinter der Begegnung</p>
               <h2 id="about-title">Therapie beginnt<br />mit <em style={{ color: "#256e5d" }}>Begegnung.</em></h2>
               <p className="body-large">Was bewegt einen Menschen? Was gibt seinem Leben Sinn? Und was verbindet uns miteinander?</p>
               <p>Diese Fragen begleiten mich von meinem Studium der Kultur- und Sozialanthropologie bis in meine psychotherapeutische Arbeit. In meinen Praxen in Wien und Mödling stehen Vertrauen, Offenheit und Verständnis im Mittelpunkt.</p>
@@ -136,7 +136,7 @@ export default function Home() {
 
         <section className="therapy section container" id="therapie" tabIndex={-1} aria-labelledby="therapy-title">
           <div className="therapy-intro">
-            <p className="eyebrow">Wege der Begleitung</p><h2 id="therapy-title">So individuell<br />wie <em>dein Leben.</em></h2>
+            <p className="eyebrow eyebrow-display">Wege der Begleitung</p><h2 id="therapy-title">So individuell<br />wie <em>dein Leben.</em></h2>
             <p>Allein, zu zweit oder als Familie.<br />Hier ist Platz für deine Perspektive.</p>
             <div className="therapy-approach">
               <div className="approach-art"><Image src={therapyThread} alt="" sizes="(max-width: 760px) 100vw, 435px" className="approach-mark" /></div>
@@ -154,7 +154,7 @@ export default function Home() {
         </section>
 
         <section className="topics" id="themen" tabIndex={-1} aria-labelledby="topics-title">
-          <div className="topics-heading"><div className="container intro-grid"><div className="eyebrow"><FadeIn rise>Was dich bewegt</FadeIn></div><FadeIn><h2 id="topics-title">Das Leben ist vielschichtig.<br /><em>Du darfst es auch sein.</em></h2></FadeIn></div></div>
+          <div className="topics-heading"><div className="container intro-grid"><div className="eyebrow eyebrow-display"><FadeIn rise>Was dich bewegt</FadeIn></div><FadeIn><h2 id="topics-title">Das Leben ist vielschichtig.<br /><em>Du darfst es auch sein.</em></h2></FadeIn></div></div>
           <div className="topics-grid container">
             {topics.map((topic) => (
               <article className={`topic ${topic.className}`} key={topic.number}>

@@ -52,6 +52,19 @@
   border-left: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
 }
 
+.graphic {
+  display: grid;
+  justify-items: center;
+  width: 100%;
+  transform: scale(1);
+  transform-origin: center;
+  transition: transform .4s ease-in-out;
+}
+
+.artwork:hover .graphic {
+  transform: scale(1.1);
+}
+
 .brain {
   position: relative;
   display: block;
@@ -76,7 +89,7 @@
   aspect-ratio: 1672 / 545.6;
   margin-top: .5rem;
   overflow: hidden;
-  transform: scale(1.15);
+  transform: translateY(-.75rem) scale(1.15);
   transform-origin: center top;
 }
 

@@ -1,10 +1,9 @@
 .page { color: var(--ink); background: var(--paper); }
-.overline { display: flex; align-items: center; gap: 1.1rem; font-family: var(--font-sans), Arial, sans-serif; font-size: .72rem; font-weight: 400; text-transform: uppercase; letter-spacing: .17em; line-height: 1.5; }
+.overline { display: flex; align-items: center; gap: 1.1rem; font-family: var(--font-sans), Arial, sans-serif; font-size: .77418rem; font-weight: 500; text-transform: uppercase; letter-spacing: .1122rem; line-height: 1.584rem; }
 .overline::after { content: ""; width: 5rem; height: 1px; background: var(--blue); opacity: .5; }
 .hero { background: var(--sand) url('/images/kontakt-hero.webp') center / cover no-repeat; overflow: hidden; }
 .heroInner { min-height: 33.333333vw; position: relative; }
 .heroCopy { padding-top: 7.05vw; margin-left: max(var(--gutter), calc((100% - 1320px) / 2)); position: relative; width: 45%; }
-.heroCopy .overline { font-size: 1.1vw; letter-spacing: .24em; line-height: 1.5; }
 .heroCopy .overline::after { display: none; }
 .heroCopy h1 { color: #5C6E5C; font-size: clamp(46.08px, 4.7488vw, 90.88px); line-height: 1.1; letter-spacing: -.045em; margin-block: 1.8vw 1.5vw; }
 .headlineAccent { color: #b65c40; font-style: italic; }
@@ -61,7 +60,7 @@
 .crisisHeading .icon { color: var(--ink); width: 4.4rem; height: 4.4rem; }
 .crisisHeading .icon svg { color: var(--terracotta); }
 .crisis h2 { font-size: clamp(1.96rem, 2.94vw, 2.8rem); margin-top: .6rem; letter-spacing: -.04em; }
-.crisis h2 em { letter-spacing: -.032em; }
+.crisis h2 em { letter-spacing: -.0192em; }
 .crisisInner > p { position: relative; border-left: 1px solid transparent; padding-left: 2rem; font-size: var(--font-size-body); line-height: 1.6; }
 .crisisInner > p::before { content: ""; position: absolute; left: -1px; top: -1rem; bottom: -1rem; border-left: 1px solid var(--line); }
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -96,7 +95,6 @@
   .hero { background-position: 62% top; }
   .heroInner { min-height: 35rem; }
   .heroCopy { padding-top: 3.5rem; margin-inline: var(--gutter); width: auto; }
-  .heroCopy .overline { font-size: .72rem; }
   .heroCopy h1 { font-size: clamp(21.76px, 5.536vw, 41.6px); margin-block: 1.5rem; }
   .heroCopy > p:last-child { max-width: 30rem; font-size: var(--font-size-body); }
   .heroBreak { display: none; }
