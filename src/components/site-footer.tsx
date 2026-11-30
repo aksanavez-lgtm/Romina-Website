@@ -22,7 +22,7 @@ export function SiteFooter() {
       </div>
       <div className={styles.contact}>
         <h2>Kontakt</h2><div className={styles.rule} />
-        <a className={styles.row} href="tel:+4368184087022"><Icon><path d="m7 3 3 4-2 3c1.5 3 3 4.5 6 6l3-2 4 3-2 4C11 22 2 13 3 5Z" /></Icon><span>0681 / 840 870 22</span></a>
+        <a className={styles.row} href="tel:+4368184087022"><Icon><path d="m7 3 3 4-2 3c1.5 3 3 4.5 6 6l3-2 4 3-2 4C11 22 2 13 3 5Z" /></Icon><span>+43 681 / 840 870 22</span></a>
         <a className={styles.row} href="mailto:praxis@psychotherapie-lauzensky.at"><Icon><rect x="2" y="4" width="20" height="16" /><path d="m2 4 10 9L22 4" /></Icon><span>praxis@psychotherapie-lauzensky.at</span></a>
       </div>
       <div className={styles.locations}>

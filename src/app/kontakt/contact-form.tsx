@@ -61,7 +61,7 @@ export function ContactForm() {
     <label className={styles.consent}><input name="privacy" type="checkbox" required /><span>Ich habe die <a href="/datenschutz">Datenschutzerklärung</a> gelesen und stimme zu.</span></label>
     <button type="submit" disabled={sending}>{sending ? "Wird gesendet…" : "Nachricht senden"}</button>
     {notice && <div className={`${styles.notice} ${notice === "error" ? styles.noticeError : ""}`} role={notice === "error" ? "alert" : "status"}>
-      <p>{notice === "success" ? "Vielen Dank. Ihre Nachricht wurde zum Versand angenommen." : <>Der Versand ist im Moment nicht möglich. Bitte rufen Sie unter <a href="tel:+4368184087022">0681 / 840 870 22</a> an oder schreiben Sie direkt an <a href="mailto:praxis@psychotherapie-lauzensky.at">praxis@psychotherapie-lauzensky.at</a>.</>}</p>
+      <p>{notice === "success" ? "Vielen Dank. Ihre Nachricht wurde zum Versand angenommen." : <>Der Versand ist im Moment nicht möglich. Bitte rufen Sie unter <a href="tel:+4368184087022">+43 681 / 840 870 22</a> an oder schreiben Sie direkt an <a href="mailto:praxis@psychotherapie-lauzensky.at">praxis@psychotherapie-lauzensky.at</a>.</>}</p>
       <button className={styles.noticeClose} type="button" onClick={() => setNotice("")} aria-label="Meldung schließen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg></button>
     </div>}
   </form>;

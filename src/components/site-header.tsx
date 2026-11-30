@@ -17,6 +17,7 @@ const navigation = [
   ["Über mich", "#ueber-mich"],
   ["Themen", "#themen"],
   ["Therapie", "#therapie"],
+  ["Ablauf&Kosten", "/ablauf-kosten"],
   ["Kontakt", "/kontakt"],
 ] as const;
 

@@ -13,7 +13,7 @@ export default function Datenschutz() {
     <main id="inhalt" tabIndex={-1} className={styles.page}><div className={`container ${styles.inner}`}>
       <h1>Datenschutz</h1>
       <h2>Verantwortliche und Kontakt</h2>
-      <p>Mag. Romina Lauzensky, Psychotherapeutin<br />Mollardgasse 34/2/40-41, 1060 Wien<br />E-Mail: <a href="mailto:praxis@psychotherapie-lauzensky.at">praxis@psychotherapie-lauzensky.at</a><br />Telefon: <a href="tel:+4368184087022">0681 / 840 870 22</a></p>
+      <p>Mag. Romina Lauzensky, Psychotherapeutin<br />Mollardgasse 34/2/40-41, 1060 Wien<br />E-Mail: <a href="mailto:praxis@psychotherapie-lauzensky.at">praxis@psychotherapie-lauzensky.at</a><br />Telefon: <a href="tel:+4368184087022">+43 681 / 840 870 22</a></p>
       <h2>Kontaktaufnahme</h2>
       <p>Wenn Sie uns per E-Mail oder Telefon kontaktieren, verarbeiten wir die von Ihnen mitgeteilten Angaben, um Ihre Anfrage zu beantworten. Beim Absenden des Kontaktformulars werden Vorname, Nachname, E-Mail-Adresse, Betreff und Nachricht an den Server dieser Website übertragen. Wenn der Versand eingerichtet ist, werden sie über den Versanddienst Brevo an praxis@psychotherapie-lauzensky.at gesendet. Die Website speichert diese Angaben nicht in einer eigenen Datenbank. Brevo verarbeitet gesendete Daten zur Zustellung der E-Mail; dabei gelten auch die Aufbewahrungsregeln des Dienstes und des E-Mail-Anbieters der Praxis. Bitte senden Sie über das Formular keine sensiblen Gesundheitsinformationen.</p>
       <p>Die Verarbeitung von Anfragen erfolgt zur Durchführung vorvertraglicher Maßnahmen beziehungsweise zur Bearbeitung Ihrer Anfrage. Für die weitere Verarbeitung im Rahmen einer Behandlung gelten die entsprechenden gesetzlichen und beruflichen Pflichten.</p>

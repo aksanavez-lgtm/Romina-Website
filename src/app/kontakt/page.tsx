@@ -33,7 +33,7 @@ export default function ContactPage() {
       </div>
     </section>
     <section className={`container ${styles.info}`} aria-label="Kontaktinformationen">
-      <div><Icon><path d="m7 3 3 4-2 3c1.5 3 3 4.5 6 6l3-2 4 3-2 4C11 22 2 13 3 5Z" /></Icon><h2>Telefon</h2><a href="tel:+4368184087022">0681 / 840 870 22</a></div>
+      <div><Icon><path d="m7 3 3 4-2 3c1.5 3 3 4.5 6 6l3-2 4 3-2 4C11 22 2 13 3 5Z" /></Icon><h2>Telefon</h2><a href="tel:+4368184087022">+43 681 / 840 870 22</a></div>
       <div><Icon><rect x="2" y="4" width="20" height="16" /><path d="m2 4 10 9L22 4" /></Icon><h2>E-Mail</h2><a href="mailto:praxis@psychotherapie-lauzensky.at">praxis@psychotherapie-lauzensky.at</a></div>
       {[locations[1], locations[0]].map(place => <div key={place.name}><Pin /><h2>Ordination {place.name}</h2><a href={mapUrl(place)} target="_blank" rel="noopener noreferrer">{place.street}<br />{place.postal}</a></div>)}
     </section>

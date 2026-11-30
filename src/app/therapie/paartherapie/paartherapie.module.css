@@ -9,7 +9,7 @@
 .copy p { margin-top: 1.95rem; font-size: var(--font-size-body); line-height: 1.45; max-width: 32rem; transform: translateY(2.5rem); }
 .copy p + p { margin-top: 1rem; }
 
-.patterns { background: var(--sage-light); color: var(--ink); }
+.patterns { background: #ebe3d9; color: var(--ink); }
 .patternsGrid { display: grid; grid-template-columns: 1fr 2.4fr .5fr; gap: 3rem; }
 .patternsLabel { padding-top: .7rem; }
 .patternsLabel span { display: block; }
@@ -34,7 +34,7 @@
 .themes li:last-child { border-bottom: 1px solid var(--line); }
 .themeNumber { font-family: var(--font-sans), Arial, sans-serif; font-size: .66rem; font-weight: 500; letter-spacing: .17em; }
 
-.beginning { background: var(--sage-soft); }
+.beginning { background: var(--rose); }
 .beginningGrid { display: grid; grid-template-columns: 1fr 2.4fr .5fr; gap: 3rem; align-items: start; }
 .beginningLabel { white-space: nowrap; padding-top: .7rem; font-size: .77418rem; line-height: 1.584rem; letter-spacing: .1122rem; }
 .beginningContent { grid-column: 2; min-width: 0; }
