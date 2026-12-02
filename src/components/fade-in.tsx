@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, type ReactNode } from "react";
 
-export function FadeIn({ children, rise = false, write = false }: { children: ReactNode; rise?: boolean; write?: boolean }) {
-  const ref = useRef<HTMLDivElement>(null);
+export function FadeIn({ children, rise = false, write = false, as = "div", delay = 0 }: { children: ReactNode; rise?: boolean; write?: boolean; as?: "div" | "span"; delay?: number }) {
+  const ref = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     const element = ref.current;
@@ -16,6 +16,7 @@ export function FadeIn({ children, rise = false, write = false }: { children: Re
       ? [{ opacity: 0, transform: "translateY(40px)" }, { opacity: 1, transform: "translateY(0)" }]
       : [{ opacity: 0 }, { opacity: 1 }], {
       duration: write ? 2750 : rise ? 1400 : 2200,
+      delay,
       easing: "ease-in-out",
       fill: "both",
     });
@@ -47,7 +48,8 @@ export function FadeIn({ children, rise = false, write = false }: { children: Re
       animation.cancel();
       reducedMotion.removeEventListener("change", showImmediately);
     };
-  }, [rise, write]);
+  }, [rise, write, delay]);
 
-  return <div ref={ref}>{children}</div>;
+  const Tag = as;
+  return <Tag ref={(element) => { ref.current = element; }}>{children}</Tag>;
 }

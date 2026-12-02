@@ -10,7 +10,7 @@
 .copy p { margin-top: 1.95rem; font-size: var(--font-size-body); line-height: 1.45; max-width: 32rem; transform: translateY(2.5rem); }
 .copy p + p { margin-top: 1rem; }
 
-.patterns { background: #ebe3d9; color: var(--ink); }
+.patterns { background: var(--paper); color: var(--ink); }
 .patternsGrid { display: grid; grid-template-columns: 1fr 2.4fr .5fr; gap: 3rem; }
 .patternsLabel { padding-top: .7rem; }
 .patternsLabel span { display: block; }
@@ -25,7 +25,7 @@
 .patternsBody p { max-width: 32rem; }
 .patternsColumn:first-child p + p { margin-top: 1.4rem; }
 
-.change { background: var(--paper); color: var(--ink); }
+.change { background: #ebe3d9; color: var(--ink); }
 .changeGrid { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(3rem, 8vw, 8rem); align-items: start; }
 .changeHeading { min-width: 0; }
 .sectionNumber { padding-top: .7rem; font-size: .66rem; line-height: 1.6; font-weight: 500; letter-spacing: .17em; }

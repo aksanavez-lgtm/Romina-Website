@@ -26,12 +26,20 @@ export default function FamilientherapiePage() {
         </div>
       </section>
 
-      <section className={`section ${styles.newWays}`} aria-labelledby="new-ways-title">
-        <div className={`container ${styles.newWaysGrid}`}>
+      <section className={styles.newWaysHeading} aria-labelledby="new-ways-title">
+        <div className={`container ${styles.newWaysHeadingInner}`}>
           <div className={`eyebrow eyebrow-display ${styles.newWaysLabel}`}><FadeIn rise>GEMEINSAM<br />NEUE WEGE ZU<br />ENTWICKELN</FadeIn></div>
+          <h2 id="new-ways-title" className={styles.newWaysTitle}>
+            <FadeIn as="span">Gemeinsam neue</FadeIn>
+            <FadeIn as="span" delay={250}><em>Wege finden</em></FadeIn>
+          </h2>
+        </div>
+      </section>
+
+      <section className={`section ${styles.newWays}`} aria-label="Familientherapie und gemeinsame Wege">
+        <div className={`container ${styles.newWaysGrid}`}>
           <div className={styles.newWaysContent}>
             <FadeIn>
-              <h2 id="new-ways-title" className={styles.newWaysTitle}>Gemeinsam neue<br /><em>Wege finden</em></h2>
               <p className={styles.newWaysLead}>In der Familientherapie geht es darum, diese Dynamiken gemeinsam sichtbar zu machen und neue Wege im Miteinander zu entwickeln.</p>
               <p className={styles.newWaysContext}>Familien sind lebendige Systeme, die durch Krankheiten, Trennungen, Patchwork-Konstellationen oder Verluste vor große Herausforderungen gestellt werden.</p>
               <p className={styles.newWaysBody}>In der Therapie bekommen die unterschiedlichen Sichtweisen und Bedürfnisse der Familienmitglieder Raum. Ziel ist es, gegenseitiges Verständnis zu fördern, festgefahrene Muster zu erkennen und neue Formen der Kommunikation und des Umgangs miteinander zu entwickeln.</p>
