@@ -1,15 +1,16 @@
 .page { color: var(--ink); background: var(--paper); }
 .overline { display: flex; align-items: center; gap: 1.1rem; font-family: var(--font-sans), Arial, sans-serif; font-size: .77418rem; font-weight: 500; text-transform: uppercase; letter-spacing: .1122rem; line-height: 1.584rem; }
 .overline::after { content: ""; width: 5rem; height: 1px; background: var(--blue); opacity: .5; }
-.hero { background: var(--sand) url('/images/kontakt-hero.webp') center / cover no-repeat; overflow: hidden; }
-.heroInner { min-height: 33.333333vw; position: relative; }
+.hero { position: relative; background: var(--sand); overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background: url('/images/kontakt-hero.webp') center / cover no-repeat; opacity: .68; filter: contrast(.95); pointer-events: none; }
+.heroInner { min-height: 33.333333vw; position: relative; z-index: 1; }
 .heroCopy { padding-top: 7.05vw; margin-left: max(var(--gutter), calc((100% - 1320px) / 2)); position: relative; width: 45%; }
 .heroCopy .overline::after { display: none; }
-.heroCopy h1 { color: #5C6E5C; font-size: clamp(46.08px, 4.7488vw, 90.88px); line-height: 1.1; letter-spacing: -.045em; margin-block: 1.8vw 1.5vw; }
+.heroCopy h1 { color: #5C6E5C; font-size: clamp(46.08px, 4.7488vw, 90.88px); line-height: 1.1; letter-spacing: -.045em; margin-block: 1.8vw 1.8vw; }
 .headlineAccent { color: #b65c40; font-style: italic; }
 .heroCopy > p:last-child { font-size: var(--font-size-body); line-height: 1.5; }
-.heroNote { width: max-content; white-space: nowrap; position: absolute; top: 57%; left: 69.7%; font-size: 2.35vw; line-height: 1.25; transform: rotate(-10deg); transform-origin: left top; }
-.info { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-top: 70px; padding-bottom: 70px; }
+.heroNote { width: max-content; white-space: nowrap; position: absolute; top: 57%; left: 69.7%; font-size: 2.35vw; line-height: 1.25; opacity: .8; transform: rotate(-10deg); transform-origin: left top; }
+.info { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-top: 106.26px; padding-bottom: 106.26px; }
 .info > div { padding-inline: 2rem; border-left: 1px solid var(--line); min-width: 0; }
 .info > div:first-child { padding-left: 0; border: 0; }
 .info > div:last-child { padding-right: 0; }
@@ -45,7 +46,7 @@
 .form input.honeypot { position: absolute; width: 1px; min-width: 1px; height: 1px; min-height: 0; padding: 0; border: 0; clip-path: inset(50%); opacity: 0; pointer-events: none; }
 .photo { min-width: 0; position: relative; min-height: 100%; }
 .photo img { object-fit: contain; object-position: center; }
-.locations { padding-block: 4.5rem; }
+.locations { padding-block: 5.85rem 7.605rem; }
 .locationGrid { display: grid; grid-template-columns: 1fr 1fr; margin-top: 1.5rem; }
 .location { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 1.5rem; padding-right: 2rem; min-width: 0; }
 .location + .location { border-left: 1px solid var(--line); padding-right: 0; padding-left: 2rem; }
@@ -92,10 +93,10 @@
   .crisisInner > p::before { display: none; }
 }
 @media(max-width: 760px) {
-  .hero { background-position: 62% top; }
+  .hero::before { background-position: 62% top; }
   .heroInner { min-height: 35rem; }
   .heroCopy { padding-top: 3.5rem; margin-inline: var(--gutter); width: auto; }
-  .heroCopy h1 { font-size: clamp(21.76px, 5.536vw, 41.6px); margin-block: 1.5rem; }
+  .heroCopy h1 { font-size: clamp(21.76px, 5.536vw, 41.6px); margin-block: 1.5rem 1.8rem; }
   .heroCopy > p:last-child { max-width: 30rem; font-size: var(--font-size-body); }
   .heroBreak { display: none; }
   .heroNote { position: relative; top: auto; left: auto; width: max-content; margin: 2.5rem 12% 2rem auto; font-size: 2rem; }

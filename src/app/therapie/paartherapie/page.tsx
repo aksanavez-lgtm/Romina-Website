@@ -30,8 +30,7 @@ export default function PaartherapiePage() {
         <div className={styles.copy}>
           <CenteredHeroText>
             <h1 id="paartherapie-title">Paartherapie</h1>
-            <h2><span>Wenn Beziehung schwierig wird, muss</span><br /><em>das nicht das Ende bedeuten.</em></h2>
-            <p>Manchmal geraten Paare in wiederkehrende Konflikte, fühlen sich <br />nicht mehr verstanden oder verlieren den Zugang zueinander.</p>
+            <h2><span>Wenn Beziehung schwierig wird, muss</span><em>das nicht das Ende bedeuten.</em></h2>
           </CenteredHeroText>
         </div>
       </section>
@@ -40,11 +39,17 @@ export default function PaartherapiePage() {
         <div className={`container ${styles.patternsGrid}`}>
           <p className={`eyebrow eyebrow-display ${styles.patternsLabel}`}><span>GEMEINSAM.</span><span>LIEBEVOLL.</span><span>RESPEKTVOLL.</span></p>
           <div className={styles.patternsContent}>
-            <h2 id="patterns-title">Beziehungsmuster<br /><em>verstehen und verändern</em></h2>
+            <h2 id="patterns-title">Beziehungsmuster<br /><em><span>verstehen und</span> verändern</em></h2>
             <h2 className={styles.patternsIntro}>In der Paartherapie geht es darum, diese Dynamiken gemeinsam zu verstehen und neue Wege im Miteinander zu entwickeln.</h2>
             <div className={styles.patternsBody}>
-              <p>Gemeinsam betrachten wir solche Beziehungsmuster und versuchen zu verstehen, was sich hinter den jeweiligen Reaktionen verbirgt. Ziel ist es, neue Formen der Kommunikation und des Umgangs miteinander zu entwickeln – mit mehr Klarheit, gegenseitigem Verständnis und Handlungsspielraum.</p>
-              <p>Dabei geht es nicht darum, einen „Schuldigen“ zu finden. Beide Partner sollen die Möglichkeit bekommen, ihre Sichtweise und ihre Bedürfnisse einzubringen und Verantwortung für ihren eigenen Anteil an der Beziehungsgestaltung zu übernehmen.</p>
+              <div className={styles.patternsColumn}>
+                <p>Manchmal geraten Paare in wiederkehrende Konflikte, fühlen sich nicht mehr verstanden oder verlieren den Zugang zueinander.</p>
+                <p>Gemeinsam betrachten wir solche Beziehungsmuster und versuchen zu verstehen, was sich hinter den jeweiligen Reaktionen verbirgt. Ziel ist es, neue Formen der Kommunikation und des</p>
+              </div>
+              <div className={styles.patternsColumn}>
+                <p>Umgangs miteinander zu entwickeln – mit mehr Klarheit, gegenseitigem Verständnis und Handlungsspielraum.</p>
+                <p>Dabei geht es nicht darum, einen „Schuldigen“ zu finden. Beide Partner sollen die Möglichkeit bekommen, ihre Sichtweise und ihre Bedürfnisse einzubringen und Verantwortung für ihren eigenen Anteil an der Beziehungsgestaltung zu übernehmen.</p>
+              </div>
             </div>
           </div>
         </div>

@@ -1,5 +1,6 @@
 .section {
   position: relative;
+  padding-block: calc(var(--section-space) * 1.25);
   background: var(--rose);
   color: var(--ink);
 }
@@ -29,7 +30,7 @@
 }
 
 .statement {
-  margin-top: 1.8rem;
+  margin-top: 2.484rem;
   color: var(--ink);
 }
 

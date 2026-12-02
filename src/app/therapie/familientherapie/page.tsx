@@ -2,7 +2,7 @@ import Image from "next/image";
 import { SiteFooter } from "@/components/site-footer";
 import { FadeIn } from "@/components/fade-in";
 import { CenteredHeroText } from "../einzeltherapie/centered-hero-text";
-import heroPhoto from "../../../../public/images/familientherapie-hero-natural-hair-fullhd.webp";
+import heroPhoto from "../../../../public/images/familientherapie-hero-freigegeben-2026-12-02.png";
 import roomPhoto from "../../../../public/images/familientherapie-raum-fuer-jede-stimme.png";
 import styles from "./familientherapie.module.css";
 

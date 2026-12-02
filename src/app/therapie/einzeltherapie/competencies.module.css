@@ -1,4 +1,4 @@
-.section { position: relative; padding-block: calc(var(--section-space) * .7) var(--section-space); background: var(--paper); color: var(--ink); }
+.section { position: relative; padding-block: calc(var(--section-space) * .7) calc(var(--section-space) * 1.3); background: var(--paper); color: var(--ink); }
 .heading { text-align: center; }
 .heading h2 { margin-block: 1.6rem 1.5rem; font-size: clamp(2.8rem, 4.7488vw, 5rem); line-height: 1.12; letter-spacing: -.045em; }
 .heading h2 em { color: #256e5d; }

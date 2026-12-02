@@ -30,7 +30,7 @@ export default function TherapyPage() {
         <div className="about-copy">
           <p className="eyebrow eyebrow-display">IM MITTELPUNKT</p>
           <h2 id="benefits-title">Was Einzeltherapie <em>bietet.</em></h2>
-          <p className={`body-large ${sectionStyles.highlight}`}><em>Je nach Situation begleite ich Sie mit Einfühlungsvermögen, Wertschätzung, Behutsamkeit, Humor und – wenn hilfreich – auch mit Klarheit und Direktheit.</em></p>
+          <p className={`body-large ${sectionStyles.highlight}`}>Je nach Situation begleite ich Sie mit Einfühlungsvermögen, Wertschätzung, Behutsamkeit, Humor und, wenn hilfreich, auch mit Klarheit und Direktheit.</p>
           <p>Ich arbeite vorwiegend gesprächstherapeutisch und integriere bei Bedarf kreative Methoden, das Systembrett, Imaginationen und meditative Elemente in den therapeutischen Prozess.</p>
           <p>In der Traumapsychotherapie kann auch das Brainspotting und der Augenfokus zum Einsatz kommen, um die Erfahrungen besser zu verarbeiten.</p>
         </div>
